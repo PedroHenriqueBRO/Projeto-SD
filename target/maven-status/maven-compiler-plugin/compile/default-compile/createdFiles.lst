@@ -1,0 +1,10 @@
+com/faculdade/sd/repository/UserRepository.class
+com/faculdade/sd/SdApplication.class
+com/faculdade/sd/repository/CarroRepository.class
+com/faculdade/sd/repository/RoleRepository.class
+com/faculdade/sd/controller/CarroController.class
+com/faculdade/sd/entity/User.class
+com/faculdade/sd/controller/RoleController.class
+com/faculdade/sd/entity/Role.class
+com/faculdade/sd/controller/UserController.class
+com/faculdade/sd/entity/Carro.class

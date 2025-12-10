@@ -1,0 +1,10 @@
+/home/pedroreis/Desktop/sd/src/main/java/com/faculdade/sd/entity/Carro.java
+/home/pedroreis/Desktop/sd/src/main/java/com/faculdade/sd/repository/CarroRepository.java
+/home/pedroreis/Desktop/sd/src/main/java/com/faculdade/sd/SdApplication.java
+/home/pedroreis/Desktop/sd/src/main/java/com/faculdade/sd/controller/CarroController.java
+/home/pedroreis/Desktop/sd/src/main/java/com/faculdade/sd/controller/RoleController.java
+/home/pedroreis/Desktop/sd/src/main/java/com/faculdade/sd/repository/UserRepository.java
+/home/pedroreis/Desktop/sd/src/main/java/com/faculdade/sd/entity/Role.java
+/home/pedroreis/Desktop/sd/src/main/java/com/faculdade/sd/entity/User.java
+/home/pedroreis/Desktop/sd/src/main/java/com/faculdade/sd/repository/RoleRepository.java
+/home/pedroreis/Desktop/sd/src/main/java/com/faculdade/sd/controller/UserController.java
